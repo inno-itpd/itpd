@@ -27,6 +27,7 @@ The exam simulates the decision to run that trial, so pitch as if the panel coul
 If your work with the customer helps explain why you're asking for this pilot, briefly say what you learned.
 
 Choose a role for the panel that can act on your pilot request.
+State whom the panel represents in one line on the title slide of your submitted deck so instructors can prepare questions for that role.
 At the start of your pitch, tell panel members whom they represent.
 
 - A **library manager** could host a tool-lending kiosk trial at one branch.
