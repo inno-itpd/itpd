@@ -20,6 +20,7 @@ The course is designed to prepare students for the Industrial Project course and
   - [Week 10: Nov 27 – Dec 3 (Final Release And Handoff)](#week-10-nov-27--dec-3-final-release-and-handoff)
   - [Week 11: Dec 4 – Dec 10 (Final Exam)](#week-11-dec-4--dec-10-final-exam)
 - [4. Assessment \& Submission Catalog](#4-assessment--submission-catalog)
+  - [Group Submissions](#group-submissions)
   - [Other Assessment Components](#other-assessment-components)
 - [5. Grading Policy \& Evaluation Scheme](#5-grading-policy--evaluation-scheme)
 - [6. Course Policies](#6-course-policies)
@@ -300,11 +301,8 @@ Weeks 4 to 10 have a hard deadline only.
 ### Week 11: Dec 4 – Dec 10 (Final Exam)
 
 - The **final exam** is on **Friday 4 December 2026**.
-  Teams present their projects with a seven-minute product pitch, a live demonstration, architectural defense and Q&A.
-  Teams demoing on the university VM follow the [shutdown rule](../requirements/repository-requirements.md#environments-and-deployment).
-- Submit the pitch deck separately in Moodle by **Thursday 3 December 2026 at 23:59**.
-  Keep it out of the product repository and present it at the exam.
-  See the [exam page](../exam/README.md) for the deck instructions.
+  See the [exam format](../exam/README.md#exam-format) and [grading criteria](../exam/README.md#grading) for the team pitch, product demo, and panel Q&A.
+- Submit the [exam materials](../exam/README.md#pitch-deck-and-demo-submission) separately in Moodle by **Thursday 3 December 2026 at 23:59**.
 - **Submission 11** is the **individual reflection and peer evaluation**.
   Submit it privately in Moodle after the final exam by **Sunday 6 December 2026 at 23:59**.
   It is available only to members of teams that presented at the final exam and is independent of Submission 10.
