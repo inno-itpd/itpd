@@ -85,6 +85,8 @@ Could you introduce us to five independent coaches willing to share their bookin
 ## Rehearsal Tips
 
 Rehearse the full pitch with demo playback or live steps and speaker handoffs.
+Practice explaining your main points in your own words so you can speak directly to the panel.
+Use slides and brief notes as cues, and avoid reading your pitch aloud from your phone or slides.
 Use prepared accounts and sample data, and make the outcome readable from the back of the room.
 See [Lecture 9, The Product Pitch Deck](../lectures/lecture-9.pdf) for examples of demos, evidence, and pilot requests.
 [Lecture 10](../lectures/lecture-10.pdf) shows how to use a result from your project to explain what you still need to learn in a pilot.
