@@ -1,11 +1,11 @@
 ---
 id: TASK-185.06
 title: Introduce the final exam pitch early in Lecture 10
-status: In Progress
+status: Done
 assignee:
   - '@codex'
 created_date: '2026-11-27 15:09'
-updated_date: '2026-11-27 15:43'
+updated_date: '2026-11-28 19:15'
 labels: []
 dependencies: []
 documentation:
@@ -39,7 +39,7 @@ The exam section starts from what students learned in customer reviews and usabi
 - [x] #3 `pnpm run lint:markdown` passes
 - [x] #4 `pnpm run test:markdown-format` and `pnpm run test:markdown-rules` pass
 - [x] #5 `pnpm run check:lectures` passes
-- [ ] #6 `pnpm run check:links` passes
+- [x] #6 `pnpm run check:links` passes
 - [x] #7 Implementation notes record the decisions made and the validation results
 <!-- DOD:END -->
 
@@ -61,4 +61,6 @@ The generated Lecture 10 PDF has 33 pages for 33 slides. Inspected rendered page
 Revised the exam section to match the lecture structure. The Discussion asks what the team could learn and try next after customer feedback and usability testing. The first teaching slide introduces a pilot as one possible next step and explains the panel’s role in the exam. Restored the evidence comparison, full worked example, quiz, and takeaways.
 
 The rebuilt PDF has 37 slides on 37 pages. The lecture consistency check passed and the rendered discussion, introduction, example, and closing slides were inspected. Markdown lint and both test suites passed. The format check passed in an isolated copy with the committed TODO.md. Verified all six rendered exam links against local files and anchors. The full link check passed earlier in the revision and later returned HTTP 503 for a pre-existing external GitHub URL used by TODO.md and course/plans/a5-plan.md. The retry reproduced that external error.
+
+The full repository link check passed with 0 errors after the transient HTTP 503 responses cleared (4667 links OK).
 <!-- SECTION:NOTES:END -->
