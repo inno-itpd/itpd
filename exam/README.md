@@ -119,3 +119,25 @@ Keep the deck out of the product repository.
 | Pilot plan and request                         |      4 | The question the pilot would answer, the decision it would inform, a plausible group, duration and success criterion, and a specific panel action that lets users try the workflow. |
 | Panel Q&A                                      |      3 | Clear, direct answers that explain the team's reasoning, use evidence where relevant, and acknowledge uncertainty where it matters.                                                 |
 | **Total**                                      | **20** |                                                                                                                                                                                     |
+
+### Scoring Guide
+
+Award each point below separately.
+Naming a topic alone does not earn the point; the team must explain it concretely.
+
+| Criterion                                      | Award One Point For Each                                                                                                                                                                                                                                          |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| User problem and opportunity                   | A specific user group and a concrete problem in its current workflow; a credible reason those users would try the product.                                                                                                                                        |
+| Product demo                                   | A realistic pilot task; a coherent demonstration of the workflow; a visible outcome; a clear connection between that outcome and the user's problem.                                                                                                              |
+| Quality requirement and architectural decision | A measurable requirement under a realistic pilot condition; an explanation of how the architectural decision helps meet it; a tradeoff and its consequence for pilot users.                                                                                       |
+| Evidence                                       | A result relevant to the pilot case; a method and conditions described clearly enough to interpret it; a conclusion supported by the result; an explanation of what remains uncertain.                                                                            |
+| Pilot plan and request                         | An open question and the decision its answer would inform; a feasible plan identifying participants, duration, activities, and support; a success criterion that helps answer the question; a specific request the chosen panel could act on to enable the pilot. |
+| Panel Q&A                                      | Direct answers to the questions asked; reasoning supported by relevant project details or evidence; recognition of limitations and uncertainty where relevant.                                                                                                    |
+
+A result that reveals a problem can earn full evidence points.
+Assess how well the team obtained and interpreted the result, rather than whether it was favourable.
+
+The same example may support several criteria.
+Under **Quality requirement and architectural decision**, assess the engineering reasoning.
+Under **Evidence**, assess the method, result, and conclusion.
+Assess Q&A across the answers as a whole.
