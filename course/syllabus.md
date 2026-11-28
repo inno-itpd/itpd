@@ -301,7 +301,7 @@ Weeks 4 to 10 have a hard deadline only.
 ### Week 11: Dec 4 – Dec 10 (Final Exam)
 
 - The **final exam** is on **Friday 4 December 2026**.
-  See the [exam format](../exam/README.md#exam-format) and [grading criteria](../exam/README.md#grading) for the team pitch, live demo, and panel Q&A.
+  See the [exam format](../exam/README.md#exam-format) and [grading criteria](../exam/README.md#grading) for the team pitch, product demo, and panel Q&A.
 - Submit the [exam materials](../exam/README.md#pitch-deck-and-demo-submission) separately in Moodle by **Thursday 3 December 2026 at 23:59**.
 - **Submission 11** is the **individual reflection and peer evaluation**.
   Submit it privately in Moodle after the final exam by **Sunday 6 December 2026 at 23:59**.

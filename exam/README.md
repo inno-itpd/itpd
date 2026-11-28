@@ -1,14 +1,15 @@
 # Final Exam
 
 - **By Thursday 3 December 2026 at 23:59**, submit your team's [pitch deck and prerecorded product demo](#pitch-deck-and-demo-submission) together in Moodle.
-- **On Friday 4 December 2026**, present the submitted deck, demonstrate your product live, and answer the panel's questions.
+- **On Friday 4 December 2026**, present the submitted deck, show your product demo (prerecorded strongly preferred), and answer the panel's questions.
 
 See [Week 11 in the syllabus](../course/syllabus.md#week-11-dec-4--dec-10-final-exam) for the full schedule.
 
 ## Exam Format
 
-1. **Product pitch and live demo (7 minutes, 17 points).**
-   Use part of your pitch to demonstrate the product live.
+1. **Product pitch and demo (7 minutes, 17 points).**
+   We strongly recommend playing your submitted prerecorded demo during the pitch.
+   If you prefer, you can demonstrate the product live.
    Every team member must speak during the pitch.
    If your demo uses the university VM, follow the [shutdown rule](../requirements/repository-requirements.md#environments-and-deployment).
 2. **Panel Q&A (5 minutes, 3 points).**
@@ -39,7 +40,7 @@ The order is suggested, and you can combine or reorder topics to suit your pitch
    Start with one concrete situation that shows who has the problem and what it costs them.
    Explain what those users do today, why they would try your product, and how you could reach the first group.
    If you have a source, you can use it to estimate how many people you could reach that way.
-2. **Live demo.**
+2. **Product demo.**
    Show one realistic workflow that proposed pilot users would carry out and the outcome that makes it worth trying.
 3. **Evidence and pilot readiness.**
 
@@ -51,7 +52,7 @@ The order is suggested, and you can combine or reorder topics to suit your pitch
      Present a result that supports your case for the pilot.
      Say what you checked, under what conditions, what you found, and what remains uncertain.
      A result from testing your chosen quality requirement can serve as this evidence.
-     You can present that result separately from the live demo.
+     You can present that result separately from the demo.
 
 4. **Pilot plan and request.**
    What question does your current evidence leave open?
@@ -83,7 +84,7 @@ Could you introduce us to five independent coaches willing to share their bookin
 
 ## Rehearsal Tips
 
-Rehearse the full pitch with the live demo and speaker handoffs.
+Rehearse the full pitch with demo playback or live steps and speaker handoffs.
 Use prepared accounts and sample data, and make the outcome readable from the back of the room.
 See [Lecture 9, The Product Pitch Deck](../lectures/lecture-9.pdf) for examples of demos, evidence, and pilot requests.
 [Lecture 10](../lectures/lecture-10.pdf) shows how to use a result from your project to explain what you still need to learn in a pilot.
@@ -101,7 +102,7 @@ You can prepare backup slides with details that would help you answer likely que
 
 ## Pitch Deck And Demo Submission
 
-Submit a prerecorded product demo together with your pitch deck in Moodle.
+Submit a prerecorded product demo together with your pitch deck in Moodle, whichever demo format you choose for the pitch.
 Include any slides you plan to use during panel Q&A in the deck you submit.
 Present the exact deck you submitted.
 Revisions after submission are prohibited.
@@ -112,7 +113,7 @@ Keep the deck out of the product repository.
 | Criterion                                      | Points | What the panel assesses                                                                                                                                                             |
 | ---------------------------------------------- | -----: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | User problem and opportunity                   |      2 | A specific user group, its current workflow, and a credible reason to try the product.                                                                                              |
-| Live demo                                      |      4 | A workflow proposed pilot users would carry out, with an outcome that makes it worth trying.                                                                                        |
+| Product demo                                   |      4 | A workflow proposed pilot users would carry out, with an outcome that makes it worth trying.                                                                                        |
 | Quality requirement and architectural decision |      4 | A measurable requirement for the demonstrated workflow under a realistic pilot condition, the decision that helps meet it, and its tradeoff for pilot users.                        |
 | Evidence                                       |      3 | A relevant result, how the team obtained it, and what the team can conclude from it.                                                                                                |
 | Pilot plan and request                         |      4 | The question the pilot would answer, the decision it would inform, a plausible group, duration and success criterion, and a specific panel action that lets users try the workflow. |
